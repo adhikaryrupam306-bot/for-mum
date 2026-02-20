@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aesthetic Pomodoro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+  <h1 class="title">Focus Mode</h1>
+
+  <div class="clock">
+    <div class="digit" id="min1"></div>
+    <div class="digit" id="min2"></div>
+    <div class="separator">:</div>
+    <div class="digit" id="sec1"></div>
+    <div class="digit" id="sec2"></div>
+  </div>
+
+  <div class="mode-buttons">
+    <button onclick="setMode('work')">Work</button>
+    <button onclick="setMode('short')">Short Break</button>
+    <button onclick="setMode('long')">Long Break</button>
+  </div>
+
+  <div class="controls">
+    <button onclick="startTimer()">Start</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+  <div class="bg-control">
+  <label for="bgUpload" class="upload-btn">Change Background</label>
+  <input type="file" id="bgUpload" accept="image/*" hidden>
+</div>
+
+<script src="script.js"></script>
+<div class="spotify-section">
+  <h2>Play Your Spotify</h2>
+
+  <input type="text" id="spotifyLink" placeholder="Paste Spotify song or playlist link">
+
+  <button onclick="loadSpotify()">Play</button>
+
+  <div id="spotifyPlayer"></div>
+</div>
+<div class="time-section">
+  <h2>Set Your Time</h2>
+
+  <input type="time" id="customTime">
+  <button onclick="setCustomTime()">Set Time</button>
+
+  <h3 id="timeDisplay"></h3>
+</div>
+</body>
+</html>
